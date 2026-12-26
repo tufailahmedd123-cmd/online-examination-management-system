@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Online Examination Management System — Review Copy
 
-# Run and deploy your AI Studio app
+**Status:** TESTED LOCAL FIX
 
-This contains everything you need to run your app locally.
+Source revision: `a435eac`.
 
-View your app in AI Studio: https://ai.studio/apps/5bf27215-4d5c-4501-ac35-b8a7fbaff543
+Local educational prototype; all displayed information is illustrative. These local changes were made with AI assistance for the owner’s review. No claim of unaided authorship or production readiness. No public repository or post has been changed.
 
-## Run Locally
+## Review changes
+- Changed script loading from module to classic script because inline event handlers require global function visibility
+- Replaced unsupported promotional figures and security claims on landing section with prototype labels
+- Preserved original CSS and JavaScript, and verified the repaired local entry point
 
-**Prerequisites:**  Node.js
+## Run locally
 
+Place index.html, style.css and script.js together. Run python -m http.server 8000 from that folder, open http://localhost:8000 and select Student Demo. Chart.js is supplied through the existing CDN link and requires connectivity (test used a local cached Chart.js).
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Verified local smoke tests
+- Demo student sign-in using built-in fictional record
+- Open sample HTML exam and begin timed exam
+- Answer selection and next-question navigation
+- Confirm submission and render evaluation report
+- No uncaught page errors observed in this workflow
+
+## Limitations
+- Browser localStorage demo; client-side credentials and result handling are not suitable for production
+- No real student data, backend, high-stakes security, proctoring or full QA testing; external fonts/icons not loaded in test environment
+- Only one sample exam workflow tested
+
+## Suggested screenshots
+- exam-workspace.png
